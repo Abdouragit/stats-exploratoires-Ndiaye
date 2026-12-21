@@ -1,4 +1,4 @@
-# Titre de votre projet : *À compléter*
+# Titre de votre projet : Analyse des résultats du test bechdel
 
 **Équipe :** Abdourahmane Ndiaye · Statistiques exploratoires · décembre 2026
 
